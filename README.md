@@ -84,11 +84,13 @@ Agent: Here are the projects I've been working on: [no save_contact call — cor
 
 ### Screenshots
 
-Run `streamlit run app.py` and capture these interactions in the browser. Save screenshots as:
-- `screenshots/example1_hiring.png` — Alice from Uber intro + agent response
-- `screenshots/example2_collab.png` — Marcus from Paradigm intro + agent response  
-- `screenshots/example3_no_trigger.png` — "I work at Google" correctly ignored
-- `screenshots/contacts_csv.png` — the contacts.csv file showing both saved entries
+**Example 1 — Contact detected + saved (Hiring)**
+
+![Example 1: Hiring intro](screenshots/Screenshot%202026-05-01%20114925.png)
+
+**Example 2 — Contact detected + saved (Collaboration)**
+
+![Example 2: Collaboration intro](screenshots/Screenshot%202026-05-01%20115750.png)
 
 ---
 
