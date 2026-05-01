@@ -1,0 +1,17 @@
+GitHub Profile: Jaydearcadian
+Name: Jaydearcadian
+Bio: Just someone aspiring for something
+Followers: 11
+Public repos: 9
+Blog: 
+Location: None
+
+--- Repositories ---
+  digital-twin: None (Python, 0 stars) https://github.com/Jaydearcadian/digital-twin
+  podmesh: Policy-bound autonomous payments on Solana with MagicBlock Ephemeral Rollups (Rust, 0 stars) https://github.com/Jaydearcadian/podmesh
+  RJP: None (TypeScript, 1 stars) https://github.com/Jaydearcadian/RJP
+  sozoku: privacy-oriented inheritance and succession layer built on arcium, built on solana. (TypeScript, 1 stars) https://github.com/Jaydearcadian/sozoku
+  playground: None (JavaScript, 0 stars) https://github.com/Jaydearcadian/playground
+  seismic-private-box: Privacy-preserving encrypted transaction box on Seismic blockchain (HTML, 1 stars) https://github.com/Jaydearcadian/seismic-private-box
+  autonomous-response-sys-experiment: a test ground to show how autonomous responsive can be brought onchain via a three layered architecture on genlayer(through intelligent contracts and optimistic democracy) (JavaScript, 1 stars) https://github.com/Jaydearcadian/autonomous-response-sys-experiment
+  rlswarm-build: A repository dedicated to building a swarm (None, 0 stars) https://github.com/Jaydearcadian/rlswarm-build

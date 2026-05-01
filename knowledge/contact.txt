@@ -1,0 +1,11 @@
+# Jay — Contact & Links
+
+GitHub: https://github.com/Jaydearcadian
+Twitter/X: https://x.com/Jaydearcadian
+
+## Key Project URLs
+- Reasoned Judgment Protocol: https://github.com/Jaydearcadian/RJP | Live: https://rjp-xi.vercel.app
+- PodMesh: https://github.com/Jaydearcadian/podmesh
+- Sozoku: https://github.com/Jaydearcadian/sozoku
+- Seismic Private Box: https://github.com/Jaydearcadian/seismic-private-box
+- Autonomous Response System: https://github.com/Jaydearcadian/autonomous-response-sys-experiment

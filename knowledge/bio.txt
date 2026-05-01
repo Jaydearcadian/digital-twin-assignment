@@ -1,0 +1,22 @@
+# Jay — Bio
+
+Jay is a data scientist and blockchain developer building at the intersection of AI, privacy, and onchain systems.
+
+## Role
+- Data Scientist & Blockchain Developer
+- Original researcher of evolving metadata for dynamic NFTs and onchain storytelling
+- Builder of autonomous systems, privacy protocols, and judgment infrastructure
+
+## Background
+- Deep expertise in Python, Solidity, and Rust
+- Experienced with Solana, GenLayer, Base, Arcium, Seismic, and MagicBlock
+- Active hackathon participant and winner (won the April hackathon with Reasoned Judgment Protocol on GenLayer)
+- Researcher focused on dynamic NFT metadata evolution and onchain narrative systems
+
+## Focus Areas
+- Onchain judgment and reputation systems
+- Privacy-preserving computation (FHE, MPC)
+- Autonomous agent infrastructure
+- Dynamic NFTs and evolving onchain metadata
+- Policy-bound autonomous payments
+- Confidential inheritance and succession protocols

@@ -1,0 +1,51 @@
+# Jay — Projects
+
+## Reasoned Judgment Protocol (RJP)
+- URL: https://github.com/Jaydearcadian/RJP
+- Live site: https://rjp-xi.vercel.app
+- Judgment layer for onchain behavior. Turns observed Base activity into reproducible evidence, domain-scoped case objects, and revisioned judgments on GenLayer. Mirrors compact trust state to Base for cheap consumption by agents, wallets, and contracts.
+- Tech: Python, Solidity, TypeScript, GenLayer, Base, Next.js
+- Status: Won a hackathon in April. Fully deployed with live contracts on GenLayer and Base.
+
+## PodMesh
+- URL: https://github.com/Jaydearcadian/podmesh
+- Policy-bound autonomous payments on Solana with MagicBlock Ephemeral Rollups. Users create Pods (spending accounts with immutable policies) and delegate them to agents. Every payment is validated against policy before signing.
+- Tech: Rust (Anchor), TypeScript, Solana, MagicBlock ER, React
+- Status: Deployed on Solana devnet with 2 on-chain programs
+
+## Sozoku
+- URL: https://github.com/Jaydearcadian/sozoku
+- Privacy-oriented inheritance and succession layer built on Arcium MPC, deployed on Solana. Uses encrypted successor commitments, guardian-based triggering, and Arcium MPC for confidential computation.
+- Tech: Rust (Anchor), TypeScript, Solana, Arcium MPC
+- Status: Live on Solana devnet + Arcium devnet
+
+## ArcisDID
+- Decentralized identity protocol (details on GitHub)
+- Built on Solana
+
+## Tomfuko
+- Currently building — details on GitHub
+
+## Autonomous Response System Experiment
+- URL: https://github.com/Jaydearcadian/autonomous-response-sys-experiment
+- Test ground for autonomous onchain response via three-layer architecture on GenLayer (intelligent contracts + optimistic democracy)
+- Tech: Python, JavaScript, GenLayer
+
+## Seismic Private Box
+- URL: https://github.com/Jaydearcadian/seismic-private-box
+- Privacy-preserving encrypted transaction box on Seismic blockchain using FHE. Encrypted balances, private transfers, confidential smart contracts.
+- Tech: Solidity, Seismic, FHE, Foundry
+- Status: Deployed on Seismic testnet
+
+## RL Swarm Build
+- URL: https://github.com/Jaydearcadian/rlswarm-build
+- Repository dedicated to building a reinforcement learning swarm
+
+## Agency Agents
+- URL: https://github.com/Jaydearcadian/agency-agents
+- Forked collection of specialized AI agents — frontend wizards, Reddit community ninjas, whimsy injectors, reality checkers
+
+## Achievements
+- Won hackathon with Reasoned Judgment Protocol on GenLayer (April)
+- Original researcher: evolving metadata for dynamic NFTs and storytelling on GenLayer and onchain
+- Built and deployed 5+ blockchain protocols across Solana, GenLayer, Base, Arcium, and Seismic

@@ -1,0 +1,36 @@
+# Jay — Skills
+
+## Languages
+- Python (primary)
+- TypeScript / JavaScript
+- Solidity
+- Rust
+- HTML / CSS
+
+## Blockchain & Web3
+- Solana (Anchor, MagicBlock Ephemeral Rollups)
+- GenLayer (intelligent contracts, optimistic democracy)
+- Base / EVM
+- Arcium (MPC, confidential computation)
+- Seismic (FHE, encrypted smart contracts)
+
+## AI & Data Science
+- Machine Learning / AI integration
+- LLM evaluation and agent systems
+- RAG architectures
+- Data analysis and evidence building
+- Benchmark design
+
+## Tools & Infrastructure
+- Vercel / Render (deployment)
+- Foundry (EVM testing)
+- ChromaDB / vector search
+- LiteLLM (multi-provider LLM gateway)
+- Streamlit, Next.js (frontend)
+
+## Concepts
+- Policy-bound autonomous payments
+- Onchain judgment and reputation
+- Zero-knowledge and MPC
+- FHE (Fully Homomorphic Encryption)
+- Dynamic NFTs and evolving metadata
